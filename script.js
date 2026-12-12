@@ -1,12 +1,9 @@
 // EDIT ISI SURAT DI SINI — tulis teksmu sendiri untuk masing-masing halaman.
 const LETTER_PAGE_1 = `Naaa, mungkin surat ini agak aneh yaa buat kamu.
-Entah kenapa setiap kali liat naaa, itu jadi moodbooster buat aku
-setiap kegiatan, prestasi, dan journey-nya yang naa post aku happy banget liatnya
+Entah kenapa setiap kali liat naaa, itu jadi moodbooster buat aku, setiap kegiatan, prestasi, dan journey-nya yang naa post aku happy banget liatnya
 i wish i'll be there. Itu keliatan seru banget walaupun aku tau itu susah yaa naaa...
-Aku pengen banget nanyain setiap hal yang naaa post. Aku mau dengerin ada cerita apa sii dibalik storynya naaa,
-apa kesulitannya naa, apa yang berkesan di setiap kegiatannya. Aku mau dengerin semuaanyaa.
-Kaya kemarin yang naaa cerita tentang ujian akhirnya itu, yang amat sangat susah ga sesuai sama apa yang dipelajarin,
-tapi naa bisa lewatin itu. Aku seneng banget walaupun dengerin ceritanya sedikit. Apalagi kalau aku bisa dengerin lebih banyak ceritanya naa.
+Aku pengen banget nanyain setiap hal yang naaa post. Aku mau dengerin ada cerita apa sii dibalik storynya naaa, apa kesulitannya naa, apa yang berkesan di setiap kegiatannya. Aku mau dengerin semuaanyaa.
+Kaya kemarin yang naaa cerita tentang ujian akhirnya itu, yang amat sangat susah ga sesuai sama apa yang dipelajarin, tapi naa bisa lewatin itu. Aku seneng banget walaupun dengerin ceritanya sedikit. Apalagi kalau aku bisa dengerin lebih banyak ceritanya naa.
 Aku rasa aku makin jatuh suka. Makasii yaa naaa buat semua hal yang sudah dibagi ke akuu, i really love it`;
 
 const LETTER_PAGE_2 = `Naaaa, i don't know how to tell you, but i think you've known this. I have a crush on you since we're in high school.
