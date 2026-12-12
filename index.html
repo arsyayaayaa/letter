@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3dadd">
+  <meta name="description" content="A little vintage pink letter, made with love.">
+  <title>A Little Letter ♡</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="rose.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="photo-wall" aria-label="Kolase foto kenangan">
+    <img class="memory-photo photo-1" src="images/photo-01.jpg" alt="Foto kenangan 1">
+    <img class="memory-photo photo-2" src="images/photo-02.jpg" alt="Foto kenangan 2">
+    <img class="memory-photo photo-3" src="images/photo-03.jpg" alt="Foto kenangan 3">
+    <img class="memory-photo photo-4" src="images/photo-04.jpg" alt="Foto kenangan 4">
+    <img class="memory-photo photo-5" src="images/photo-05.jpg" alt="Foto kenangan 5">
+    <img class="memory-photo photo-6" src="images/photo-06.jpg" alt="Foto kenangan 6">
+    <img class="memory-photo photo-7" src="images/photo-07.jpg" alt="Foto kenangan 7">
+    <img class="memory-photo photo-8" src="images/photo-08.jpg" alt="Foto kenangan 8">
+    <img class="memory-photo photo-9" src="images/photo-09.jpg" alt="Foto kenangan 9">
+  </div>
+  <div class="grain"></div>
+  <main class="scene">
+    <div class="decor decor-top">✿　୨୧　✿</div>
+    <div class="music-player" aria-label="Pemutar musik">
+      <button class="music-toggle" id="musicToggle" aria-label="Putar musik">▶</button>
+      <div class="music-meta"><strong>Jatuh Suka</strong><span>Tulus</span></div>
+      <div class="music-progress-wrap"><div class="music-progress" id="musicProgress"></div></div>
+      <span class="music-note">♫</span>
+      <audio id="backgroundMusic" preload="metadata" loop>
+        <source src="assets/jatuh-suka.m4a" type="audio/mp4">
+      </audio>
+    </div>
+    <p class="eyebrow" id="introLabel">A LITTLE SOMETHING FOR YOU</p>
+    <h1 id="introTitle">You have a letter<span>♡</span></h1>
+    <p class="subtitle" id="introSubtitle">A tiny envelope, with a whole lot of love inside.</p>
+
+    <section class="envelope-stage" aria-label="Surat di dalam amplop">
+      <div class="letter-preview" id="letterPreview">
+        <div class="preview-paper">
+          <span class="preview-flower">❀</span>
+          <p>To my dearest,</p>
+          <span class="tiny-heart">♡</span>
+        </div>
+      </div>
+      <div class="envelope" id="envelope">
+        <div class="env-back"></div>
+        <div class="env-pocket"></div>
+        <div class="env-flap"></div>
+        <button class="seal" id="openBtn" aria-label="Buka amplop">
+          <span>✿</span>
+        </button>
+      </div>
+    </section>
+
+    <button class="primary-btn" id="startBtn">Open my letter <span>♡</span></button>
+    <p class="hint" id="hint">tap the envelope to open</p>
+
+    <section class="letter-view" id="letterView" aria-live="polite">
+      <article class="letter-page" id="pageOne">
+        <div class="paper-border"></div>
+        <div class="paper-content">
+          <div class="paper-top">♡　A LETTER FOR YOU　♡</div>
+          <h2>To my dearest,</h2>
+          <div class="letter-text" id="letterText1"></div>
+          <div class="page-footer">— with love, always —</div>
+          <div class="page-number">01 / 02</div>
+        </div>
+      </article>
+      <article class="letter-page second-page" id="pageTwo">
+        <div class="paper-border"></div>
+        <div class="paper-content">
+          <div class="paper-top">♡　A LETTER FOR YOU　♡</div>
+          <h2>And one more thing...</h2>
+          <div class="letter-text" id="letterText2"></div>
+          <div class="page-footer">forever yours ♡</div>
+          <div class="page-number">02 / 02</div>
+        </div>
+      </article>
+      <div class="page-controls">
+        <button class="secondary-btn" id="backBtn">← Back</button>
+        <span id="pageStatus">Page 1 of 2</span>
+        <button class="primary-btn small" id="nextBtn">Next page →</button>
+        <button class="primary-btn small" id="finishBtn">Finish ♡</button>
+      </div>
+    </section>
+
+    <section class="ending" id="ending">
+      <div class="ending-heart">♡</div>
+      <h2>That’s the end of my letter</h2>
+      <p>But not the end of what I want to say. ♡</p>
+      <button class="secondary-btn" id="againBtn">Read it again ↺</button>
+    </section>
+    <div class="decor decor-bottom">❀　♡　୨୧　♡　❀</div>
+    <p class="signature">written with a little bit of magic</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

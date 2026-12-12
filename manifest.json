@@ -1,0 +1,18 @@
+{
+  "name": "A Little Vintage Pink Letter",
+  "short_name": "Pink Letter",
+  "description": "A vintage soft pink letter experience",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3dadd",
+  "theme_color": "#f3dadd",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "rose.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
