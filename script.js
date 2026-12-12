@@ -1,15 +1,18 @@
 // EDIT ISI SURAT DI SINI — tulis teksmu sendiri untuk masing-masing halaman.
-const LETTER_PAGE_1 = `Tuliskan isi surat halaman pertama di sini.
+const LETTER_PAGE_1 = `Naaa, mungkin surat ini agak aneh yaa buat kamu.
+Entah kenapa setiap kali liat naaa, itu jadi moodbooster buat aku
+setiap kegiatan, prestasi, dan journey-nya yang naa post aku happy banget liatnya
+i wish i'll be there. Itu keliatan seru banget walaupun aku tau itu susah yaa naaa...
+Aku pengen banget nanyain setiap hal yang naaa post. Aku mau dengerin ada cerita apa sii dibalik storynya naaa,
+apa kesulitannya naa, apa yang berkesan di setiap kegiatannya. Aku mau dengerin semuaanyaa.
+Kaya kemarin yang naaa cerita tentang ujian akhirnya itu, yang amat sangat susah ga sesuai sama apa yang dipelajarin,
+tapi naa bisa lewatin itu. Aku seneng banget walaupun dengerin ceritanya sedikit. Apalagi kalau aku bisa dengerin lebih banyak ceritanya naa.
+Aku rasa aku makin jatuh suka. Makasii yaa naaa buat semua hal yang sudah dibagi ke akuu, i really love it`;
 
-Kamu bisa membuat beberapa paragraf dengan menambahkan baris kosong.
-
-Ganti teks ini dengan kata-katamu sendiri. ♡`;
-
-const LETTER_PAGE_2 = `Tuliskan lanjutan suratmu di halaman kedua.
-
-Semoga setiap kata yang kamu tulis bisa sampai ke hati orang yang membacanya.
-
-With love, always. ♡`;
+const LETTER_PAGE_2 = `Naaaa, i don't know how to tell you, but i think you've known this. I have a crush on you since we're in high school.
+Aku rasa aku emang udah harus bilang ini siii ke naaa. Naaa, aku berani bilang sekarang, karena kyknya naa udah punya someone yaa, boyfriend(?).
+Jadi aku ga berekspektasi apa apa untuk dibalas perasaannya. Aku cuma mau confess aja. Aku berharap semoga ini ga akan buat kita menjadi asing yaa naaa,
+I'd love to see everything about you naaaa `;
 
 const $ = (id) => document.getElementById(id);
 $('letterText1').textContent = LETTER_PAGE_1;
