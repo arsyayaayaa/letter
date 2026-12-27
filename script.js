@@ -7,9 +7,7 @@ Kaya kemarin yang naaa cerita tentang ujian akhirnya itu, yang amat sangat susah
 Aku rasa aku makin jatuh suka. Makasii yaa naaa buat semua hal yang sudah dibagi ke akuu, i really love it`;
 
 const LETTER_PAGE_2 = `Naaaa, i don't know how to tell you, but i think you've known this. I have a crush on you since we're in high school dan maaf karena namamu sering kurayukan kepada tuhan dan muncul di doa-doaku. Maaf yaa naaaa
-Aku rasa aku emang udah harus bilang ini siii ke naaa. Naaa, aku berani bilang sekarang, karena kyknya naa udah punya someone yaa, boyfriend(?). Jadi aku ga berekspektasi apa apa untuk dibalas perasaannya.
-Aku cuma mau confess aja. Aku berharap semoga ini ga akan buat kita menjadi asing yaa naaa,
-I'd love to see everything about you naaaa`;
+Aku rasa aku emang udah harus bilang ini siii ke naaa. Naaa, aku berani bilang sekarang, karena kyknya naa udah punya someone yaa, boyfriend(?). Jadi aku ga berekspektasi apa apa untuk dibalas perasaannya. Aku cuma mau confess aja. Aku berharap semoga ini ga akan buat kita menjadi asing yaa naaa, I'd love to see everything about you naaaa`;
 
 const $ = (id) => document.getElementById(id);
 $('letterText1').textContent = LETTER_PAGE_1;
